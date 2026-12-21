@@ -2,11 +2,11 @@
 
 <!-- BEGIN upstream-version: generated from tools/readme-header.md, do not edit -->
 [![CI](https://github.com/vcasadei/openspec-casadei/actions/workflows/installers.yml/badge.svg?branch=main)](https://github.com/vcasadei/openspec-casadei/actions/workflows/installers.yml)
-[![Synced to OpenSpec](https://img.shields.io/badge/synced_to_OpenSpec-v2.4.1-blue)](https://github.com/Fission-AI/OpenSpec/commit/f0c26a9584064f615d520e5589d070adaaaafc78)
+[![Synced to OpenSpec](https://img.shields.io/badge/synced_to_OpenSpec-v2.4.1-blue)](https://github.com/Fission-AI/OpenSpec/commit/b63cc4fb9a9c57b3685d2189113107eefca8ffcb)
 
 My personal fork of [OpenSpec](https://github.com/Fission-AI/OpenSpec), synced
 to **v2.4.1** (upstream commit
-[`f0c26a9`](https://github.com/Fission-AI/OpenSpec/commit/f0c26a9584064f615d520e5589d070adaaaafc78)), set up
+[`b63cc4f`](https://github.com/Fission-AI/OpenSpec/commit/b63cc4fb9a9c57b3685d2189113107eefca8ffcb)), set up
 the way I like to work.
 <!-- END upstream-version -->
 
